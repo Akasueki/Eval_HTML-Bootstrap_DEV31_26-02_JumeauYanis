@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Student</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <h1>Digital Student</h1>
+    
+    <h2>Introduction</h2>
+        <p>
+            Bienvenue, sur cette page vous allez pouvoir comprendre pourquoi en tant que futur développeur connaître l'html et le CSS n'est jamais une perte de temps,
+            et est crucial en tant que socle de connaissance.
+        </p>
+
+    <h2>Pourquoi apprendre le HTML/CSS</h2>
+        <p>
+            L'intêret d'apprendre l'HTML et le CSS est nécessaire comme socle de connaissance dans le développement, ce sont les langages de base dans un site web.
+            Même si aujourd'hui on peut coder un site avec de l'IA il reste important de comprendre le langage afin de pouvoir corriger les erreurs de codes,
+            les problèmes d'accessibilités ou même debugger votre site web.
+        </p>
+
+            <h2>Les balises de base</h2>
+
+                <h3>Nous allons maintenant introduire les balises de base</h3>
+
+                <section>
+                <div id="balise">
+                <h4>Titres</h4>
+                    <p>
+                        Les balises pour les titres commencent de &lt;h1&gt; jusqu'à &lt;h6&gt;, réduisant en taille.
+                    </p>
+                    
+                        <pre><code>&lt;h1&gt;Titre principal&lt;/h1&gt;</pre></code>
+                        <pre><code>&lt;h2&gt;Titres&lt;/h1&gt;</pre></code>
+                </div>
+
+                <div id="balise">
+                <h4>Paragraphes</h4>
+                    <p>
+                       Pour les paragraphes de texte la balise &lt;p&gt; est utile, voir même importante car elle permet une mise en page automatique d'un bloc de texte ce qui améliore la lisibilité.
+                       En plus d'indiquer aux lecteurs d'écran qu'il s'agit d'un paragraphe, remplissant donc également une fonction d'accessibilité.
+                    </p>
+                        <pre><code>&lt;p&gt;Ceci est un paragraphe.&lt;/p&gt;</code></pre>
+                </div>
+
+                <div id="balise">
+                <h4>Liens</h4>
+                    <p>
+                        La balise &lt;a&gt; sert à créer des liens texte, que ça soit entre deux pages différentes, une section de la page actuelle ou même une addresse mail.
+                    </p>
+
+                    <p>
+                        Le code ci dessous permet de créer un lien redirigeant à la page de Google avec un exemple sur lequel vous pouvez cliquez juste en dessous.
+                    </p>
+                        <pre><code>&lt;a href="https://www.google.com/"&gt;Google&lt;/a&gt;</code></pre>
+                        <a href="https://www.google.com/">Google</a>
+                </div>
+
+                <div id="balise">
+                <h4>Images</h4>
+                    <p>
+                        Pour inserez des images sur votre page web, vous pouvez utiliser la balise &lt;img&gt;. Elle vous permet d'y inserez des images que avez téléchargez sur votre ordinateur via un chemin direct,
+                        ou alors via un lien inclut dans la balise.
+                    </p>
+
+                    <p>
+                        Voici un exemple avec un lien vers une image lorem picsum, alt sert à fournir un texte alternative en cas de problème et que l'image ne peux pas charger. Il est aussi crucial
+                        pour l'accessibilié car c'est ce que les lecteurs d'écran vont lire.
+                    </p>
+                        <pre><code>&lt;img src="https://picsum.photos/50" alt="Image lorem picsum"&gt;</code></pre>
+
+                    <img src="https://picsum.photos/50" alt="Image lorem picsum">
+
+                    <p>
+                        Pour utiliser une image directement depuis votre ordinateur le chemin sera celui que vous allez faire en partant de ce fichier jusqu'à l'image. Par exemple si vous avez un dossier image directement dans celui où vous avez créer votre html
+                        vous pourrez entrer ce code.
+                    </p>
+                        <pre><code>&lt;img src="images/photo.png" alt="Photo d'une personne"&gt;</code></pre>
+                </div>
+
+                <div id="balise">
+                <h4>Listes</h4>
+                    <p>
+                        Pour les listes il y a deux balises à retenir. &lt;ul&gt; et &lt;li&gt;, &lt;ul&gt; permet de créer des listes non ordonnés tandis que &lt;li&gt; permet de créer les éléments la liste. 
+                    </p>
+                    
+                        &lt;ul&gt;<br>
+                            &lt;li&gt;élément 1&lt;/li&gt;<br>
+                            &lt;li&gt;élément 2&lt;/li&gt;<br>
+                        &lt;/ul&gt;
+                    </p>
+                </div>
+
+                <div id="balise">
+                <h4>Tableaux</h4>
+                    <p>
+                        Similaire aux listes les tableaux utilisent plusieurs balises. Commençant avec &lt;table&gt; pour définir un tableau et organiser des éléments en ligne et en colonne.
+                        La balise &lt;th&gt; sert à créer des cellules d'en-tête, tandis que &lt;tr&gt; sert à créer les différentes lignes qui vont composer un tableau. Pour finir
+                        &lt;td&gt; sont les cellules standard d'un tableau que l'on inclut dans une balise &lt;tr&gt;.
+                    </p>
+                    </div>
+        </section>
+    
+    <h2>Tips et bonnes pratiques</h2>
+            <p>
+                Une bonne pratique est de garder son code lisible si quelqu'un doit passer après vous. Pour ça garder une code suffisamment espacé est nécessaire, le code sémantique
+                aide énormément à savoir quel partie remplie quel fonction et permet de s'y retrouver plus rapidement également.
+            </p>
+            <p>
+                Une autre astuce est de laisser des commentaires que ça soit pour vous même ou quelqu'un d'autre, indiquer quel partie sert à quoi, vous faire un rappel de quel partie vous devez
+                continuer, etc...
+            </p>
+
+    <h2>Contact</h2>
+        <fieldset>
+                <legend>Vous avez une question ?</legend>
+            <div>
+                <input type="text" name="prénom" id="firstName" placeholder="Votre prénom">
+            </div>
+
+            <div>
+                <input type="email" name="mail" id="mail" placeholder="Votre Email">
+            </div>
+
+            <div>
+                <label for="comments">Laissez un commentaire:</label>
+                <br>
+                <textarea name="comments" id="comments" cols="70" rows="10" placeholder="Posez votre question ici."></textarea>
+            </div>
+
+            <div>
+                <input type="checkbox" name="newsletter" id="newsletter">
+                <label for="newsletter">S'abonner à la newsletter</label>
+            </div>
+
+            <div>
+                <button type="submit">Envoyer</button>
+                <button type="reset">Effacer</button>
+            </div>
+   
+</body>
+</html>
